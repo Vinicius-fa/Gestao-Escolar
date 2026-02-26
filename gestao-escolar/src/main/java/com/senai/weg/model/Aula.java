@@ -1,24 +1,25 @@
 package com.senai.weg.model;
 
 import java.time.LocalDate;
+import java.time.LocalDateTime;
 
 public class Aula {
     private long id;
     private Turma turma;
-    private LocalDate dataHora;
+    private LocalDateTime dataHora;
     private String assunto;
 
     public Aula() {
     }
 
-    public Aula(long id, Turma turma, LocalDate dataHora, String assunto) {
+    public Aula(long id, Turma turma, LocalDateTime dataHora, String assunto) {
         this.id = id;
         this.turma = turma;
         this.dataHora = dataHora;
         this.assunto = assunto;
     }
 
-    public Aula(Turma turma, LocalDate dataHora, String assunto) {
+    public Aula(Turma turma, LocalDateTime dataHora, String assunto) {
         this.turma = turma;
         this.dataHora = dataHora;
         this.assunto = assunto;
@@ -40,11 +41,11 @@ public class Aula {
         this.turma = turma;
     }
 
-    public LocalDate getDataHora() {
+    public LocalDateTime getDataHora() {
         return dataHora;
     }
 
-    public void setDataHora(LocalDate dataHora) {
+    public void setDataHora(LocalDateTime dataHora) {
         this.dataHora = dataHora;
     }
 

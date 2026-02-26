@@ -1,4 +1,10 @@
 package com.senai.weg.dto.response;
 
-public record AulaResponse() {
-}
+import java.time.LocalDate;
+
+public record AulaResponse(
+        Long id,
+        String nomeTurma,
+        LocalDate dataHora,
+        String assunto
+) {}

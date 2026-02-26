@@ -1,4 +1,10 @@
 package com.senai.weg.dto.request;
 
-public record AlunoRequest() {
-}
+import java.time.LocalDate;
+
+public record AlunoRequest(
+        String nome,
+        String email,
+        String matricula,
+        LocalDate dataNascimento
+){}

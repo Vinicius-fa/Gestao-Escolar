@@ -1,4 +1,11 @@
 package com.senai.weg.dto.request;
 
-public record CursoRequest() {
-}
+import com.senai.weg.model.Professor;
+
+import java.util.List;
+
+public record CursoRequest(
+        String nome,
+        String codigo,
+        List<Professor> listaProfessorIds
+) {}

@@ -1,4 +1,9 @@
 package com.senai.weg.dto.request;
 
-public record AulaRequest() {
-}
+import java.time.LocalDate;
+
+public record AulaRequest(
+        Long turmaId,
+        LocalDate dataHora,
+        String assunto
+) {}

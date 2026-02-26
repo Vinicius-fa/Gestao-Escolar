@@ -7,24 +7,24 @@ public class Aluno {
     private String nome;
     private String email;
     private String matricula;
-    private LocalDate data_nascimento;
+    private LocalDate dataNascimento;
 
     public Aluno() {
     }
 
-    public Aluno(Long id, String nome, String email, String matricula, LocalDate data_nascimento) {
+    public Aluno(Long id, String nome, String email, String matricula, LocalDate dataNascimento) {
         this.id = id;
         this.nome = nome;
         this.email = email;
         this.matricula = matricula;
-        this.data_nascimento = data_nascimento;
+        this.dataNascimento = dataNascimento;
     }
 
-    public Aluno(String nome, String email, String matricula, LocalDate data_nascimento) {
+    public Aluno(String nome, String email, String matricula, LocalDate dataNascimento) {
         this.nome = nome;
         this.email = email;
         this.matricula = matricula;
-        this.data_nascimento = data_nascimento;
+        this.dataNascimento = dataNascimento;
     }
 
     public Long getId() {
@@ -59,11 +59,11 @@ public class Aluno {
         this.matricula = matricula;
     }
 
-    public LocalDate getData_nascimento() {
-        return data_nascimento;
+    public LocalDate getDataNascimento() {
+        return dataNascimento;
     }
 
-    public void setData_nascimento(LocalDate data_nascimento) {
-        this.data_nascimento = data_nascimento;
+    public void setDataNascimento(LocalDate dataNascimento) {
+        this.dataNascimento = dataNascimento;
     }
 }

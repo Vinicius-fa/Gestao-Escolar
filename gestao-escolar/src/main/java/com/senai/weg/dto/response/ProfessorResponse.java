@@ -1,4 +1,8 @@
 package com.senai.weg.dto.response;
 
-public class ProfessorResponse {
-}
+public record ProfessorResponse(
+        long id,
+        String nome,
+        String email,
+        String disciplina
+) {}
