@@ -7,6 +7,6 @@ import java.util.List;
 public record CursoResponse(
         long id,
         String nome,
-        String email,
-        List<Professor> listaProfessores
+        String codigo,
+        List<String> listaProfessores
 ) {}

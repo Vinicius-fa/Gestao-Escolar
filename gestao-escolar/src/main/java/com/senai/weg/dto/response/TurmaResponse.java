@@ -9,5 +9,5 @@ public record TurmaResponse(
         String nome,
         String nomeCurso,
         String nomeProfessor,
-        List<Aluno> listaAlunos
+        List<String> listaAlunos
 ) {}
